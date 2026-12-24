@@ -151,6 +151,24 @@ body {
   box-shadow: 0 0 0 3px rgba(24, 103, 224, .32), 0 10px 24px rgba(24, 103, 224, .28);
 }
 
+/* 네이버 블로그 버튼 — 초록 말풍선 + bold b 마크로 즉시 인지 */
+.fab__btn--blog {
+  background: #03C75A;
+  border-color: rgba(3, 199, 90, .45);
+  color: #FFFFFF;
+  box-shadow: 0 6px 20px rgba(3, 199, 90, .32), 0 1px 2px rgba(23, 33, 54, .08);
+}
+.fab__btn--blog svg {
+  width: 24px;
+  height: 24px;
+}
+.fab__btn--blog:hover,
+.fab__btn--blog:focus-visible {
+  background: #02B150;
+  color: #FFFFFF;
+  box-shadow: 0 10px 24px rgba(3, 199, 90, .42);
+}
+
 /* 말풍선 라벨 (호버·포커스) */
 .fab__btn::before {
   content: attr(data-tip);
@@ -216,6 +234,10 @@ body {
   .fab__btn svg {
     width: 19px;
     height: 19px;
+  }
+  .fab__btn--blog svg {
+    width: 22px;
+    height: 22px;
   }
   /* 터치 기기에서는 말풍선 대신 버튼 자체로 인지 (aria-label 유지) */
   .fab__btn::before { display: none; }
